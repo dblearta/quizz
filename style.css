@@ -1,0 +1,79 @@
+body {
+    background-image: url('https://4kwallpapers.com/images/wallpapers/glossy-abstract-1920x1080-9602.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.container{
+    margin-left: 450px;
+    margin-top: 50px;
+    background-color: whitesmoke;
+    width: 600px;
+    height: 600px;
+    border-radius: 10px;
+}
+
+#maintext{
+    padding-top: 50px;
+    text-align: center;
+    color: rgba(75, 32, 117);
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#startBtn{
+    padding: 15px;
+    border-radius: 10px;
+    margin-left: 205px;
+    border-color: none;
+    width: 200px;
+    box-shadow: rgba(51, 19, 88) 0px 7px 29px 0px;
+    font-size: large;
+    color: white;
+    background-color: rgba(75, 32, 117);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#optionsBtn{
+    padding: 15px;
+    border-radius: 10px;
+    border-color: none;
+    width: 170px;
+    box-shadow: rgba(51, 19, 88) 0px 7px 29px 0px;
+    font-size: large;
+    color: rgba(51, 19, 88) ;
+    background-color: whitesmoke;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: -4px;
+}
+
+#creditsBtn{
+    padding: 15px;
+    border-radius: 10px;
+    border-color: none;
+    width: 170px;
+    box-shadow: rgba(51, 19, 88) 0px 7px 29px 0px;
+    font-size: large;
+    color: rgba(51, 19, 88) ;
+    background-color: whitesmoke;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.linkToGame{
+    text-decoration: none;
+    color: white
+}
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    
+}
+
+#creditsBtn:hover, #optionsBtn:hover, #startBtn:hover{
+    cursor: pointer;
+    transform: translateY(-7px);
+    transition: transform 150ms;
+}
